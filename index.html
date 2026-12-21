@@ -1,16 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bochra Jlassi | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bochra Jlassi | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fc;
+    color: #20243a;
+    line-height: 1.7;
+}
+
+header {
+    background: #20243a;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #6c63ff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #666;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+.card h3 {
+    color: #6c63ff;
+    margin-bottom: 12px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #e9e8ff;
+    color: #5148c9;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+footer {
+    background: #20243a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Bochra Jlassi</h1>
-    <h2>Web Developer</h2>
+<header>
+<nav>
+    <h3>Bochra Jlassi</h3>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+</header>
 
-    <p>Welcome to my portfolio!</p>
+<div class="hero">
+    <h1>Hi, I'm Bochra Jlassi</h1>
+    <h2>Web Developer | ICT Student</h2>
+    <p>
+        I build responsive websites and digital solutions.
+        Welcome to my portfolio!
+    </p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an ICT student specializing in Networks
+        and Telecommunication Systems, interested in
+        web development, IoT and digital technologies.
+        I enjoy creating practical and user-friendly solutions.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Ben Ayed Seafood</h3>
+            <p>
+                A seafood website developed to present
+                products and organize the online experience.
+            </p>
+            <p><strong>Technologies:</strong> HTML, CSS,
+            JavaScript, Bootstrap</p>
+        </div>
+
+        <div class="card">
+            <h3>Syris L&C</h3>
+            <p>
+                A web platform concept designed for
+                managing different user roles.
+            </p>
+            <p><strong>Technologies:</strong> Angular, SQL</p>
+        </div>
+
+        <div class="card">
+            <h3>BearPi IoT Dashboard</h3>
+            <p>
+                An IoT environmental monitoring project
+                featuring sensor data visualization
+                and alert management.
+            </p>
+            <p><strong>Technologies:</strong> STM32, C,
+            Python, HTML, CSS, JavaScript, ThingsBoard</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Bootstrap</span>
+        <span>Angular</span>
+        <span>SQL</span>
+        <span>Python</span>
+        <span>STM32</span>
+        <span>IoT</span>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p style="text-align:center;">
+        Interested in working together? Let's connect!
+    </p>
+</section>
+
+<footer>
+    © 2026 Bochra Jlassi | Portfolio
+</footer>
 
 </body>
 </html>
